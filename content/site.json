@@ -60,6 +60,14 @@
         { "id": "rank", "title": "排行榜" },
         { "id": "guide", "title": "读榜指南" }
       ]
+    },
+    {
+      "id": "zgsxq",
+      "title": "中国式相亲",
+      "groups": [
+        { "id": "route", "title": "剧情选项" },
+        { "id": "data", "title": "数据图鉴" }
+      ]
     }
   ]
 }
