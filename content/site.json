@@ -66,7 +66,9 @@
       "title": "中国式相亲",
       "groups": [
         { "id": "route", "title": "剧情选项" },
-        { "id": "data", "title": "数据图鉴" }
+        { "id": "task", "title": "任务与事件" },
+        { "id": "data", "title": "数据图鉴" },
+        { "id": "achievement", "title": "成就" }
       ]
     }
   ]
