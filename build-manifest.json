@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-21T19:19:29.940055+00:00",
+  "built_at": "2026-12-21T22:12:09.033349+00:00",
   "pages": 115,
   "by_game": {
     "dohna": 16,
@@ -17,7 +17,7 @@
     "failed": 0,
     "format": "webp"
   },
-  "site_bytes": 144095277,
+  "site_bytes": 144099764,
   "warnings": [],
   "output": "D:\\Development\\Projects\\game-wiki\\dist-wiki"
 }
