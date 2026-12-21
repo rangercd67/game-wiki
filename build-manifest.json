@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-21T19:08:45.723560+00:00",
-  "pages": 107,
+  "built_at": "2026-12-21T19:19:29.940055+00:00",
+  "pages": 115,
   "by_game": {
     "dohna": 16,
     "p5r": 20,
@@ -8,7 +8,7 @@
     "p4g": 19,
     "arknights": 28,
     "boardgame": 4,
-    "zgsxq": 7
+    "zgsxq": 15
   },
   "media": {
     "written": 280,
@@ -17,7 +17,7 @@
     "failed": 0,
     "format": "webp"
   },
-  "site_bytes": 143844991,
+  "site_bytes": 144095277,
   "warnings": [],
   "output": "D:\\Development\\Projects\\game-wiki\\dist-wiki"
 }

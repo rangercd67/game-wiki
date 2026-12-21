@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-CN" data-prefix="../../" data-site="藏经阁">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="3DM 二十四篇成就攻略的合并表：成就名、达成条件与做法/备注（24 项）。">
+  <title>成就一览 · 藏经阁</title>
+  <script>
+    (() => {
+      const saved = localStorage.getItem("wiki-theme");
+      const preferred = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = saved === "dark" || saved === "light" ? saved : preferred;
+    })();
+  </script>
+  <link rel="stylesheet" href="../../assets/wiki.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button id="navToggle" class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="brand" href="../../">
+        <span class="brand-mark">藏</span>
+        <span class="brand-text"><strong>藏经阁</strong><small>PERSONA GUIDE WIKI</small></span>
+      </a>
+      <nav class="game-tabs" aria-label="游戏切换">
+<a href="../../dohna/">多娜多娜</a>
+<a href="../../p5r/">P5R 皇家版</a>
+<a href="../../p3p/">P3P 携带版</a>
+<a href="../../p4g/">P4G 黄金版</a>
+<a href="../../arknights/">明日方舟</a>
+<a href="../../boardgame/">桌游</a>
+<a href="../../zgsxq/" class="active">中国式相亲</a>
+      </nav>
+      <div class="topbar-actions">
+        <button id="searchOpen" class="search-open" type="button" aria-label="搜索">
+          <span aria-hidden="true">⌕</span><span class="search-hint">搜索</span>
+        </button>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="切换深浅主题">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <nav class="nav-tree" aria-label="页面导航">
+<div class="nav-game">
+<a class="nav-game-title" href="../../dohna/">多娜多娜</a>
+<div class="nav-group"><span>常用攻略</span><ul>
+<li><a href="../../dohna/characters/">可操作角色一览</a></li>
+<li><a href="../../dohna/badges/">徽章搭配</a></li>
+<li><a href="../../dohna/talent-basics/">人材属性与经营环节</a></li>
+</ul></div>
+<div class="nav-group"><span>数据图鉴</span><ul>
+<li><a href="../../dohna/weapons/">武器系统与选型</a></li>
+<li><a href="../../dohna/weapon-prices/">武器数据表</a></li>
+<li><a href="../../dohna/talent-traits/">人才词条一览</a></li>
+<li><a href="../../dohna/special-talents/">特殊人才一览</a></li>
+<li><a href="../../dohna/talent-ratings/">特殊人才评价</a></li>
+<li><a href="../../dohna/drop-maps/">掉落点路线图</a></li>
+<li><a href="../../dohna/drop-details/">掉落明细与掉落率</a></li>
+<li><a href="../../dohna/badge-locations/">徽章位置一览</a></li>
+<li><a href="../../dohna/special-talents-quests/">特殊人才任务条件</a></li>
+</ul></div>
+<div class="nav-group"><span>剧情与分支</span><ul>
+<li><a href="../../dohna/chapter-branches/">章节不可逆节点与结局</a></li>
+<li><a href="../../dohna/episode-flow/">全话流程表（第 1～59 话）</a></li>
+<li><a href="../../dohna/walkthrough/">逐日流程（DAY 1～68）</a></li>
+</ul></div>
+</div>
+<div class="nav-game">
+<a class="nav-game-title" href="../../p5r/">P5R 皇家版</a>
+<div class="nav-group"><span>常用攻略</span><ul>
+<li><a href="../../p5r/guide-start/">新手必读：该优先发展什么</a></li>
+<li><a href="../../p5r/guide-schedule/">全事件白金攻略日程</a></li>
+<li><a href="../../p5r/guide-treasure-demon/">宝魔出现位置与掉落</a></li>
+</ul></div>
+<div class="nav-group"><span>殿堂攻略</span><ul>
+<li><a href="../../p5r/palace-shido/">色欲的城堡（鸭志田）</a></li>
+<li><a href="../../p5r/palace-madarame/">虚荣的美术馆（斑目）</a></li>
+<li><a href="../../p5r/palace-kaneshiro/">暴食的银行（金城）</a></li>
+<li><a href="../../p5r/palace-futaba/">愤怒的金字塔（双叶）</a></li>
+<li><a href="../../p5r/palace-okumura/">贪婪的宇宙基地（奥村）</a></li>
+<li><a href="../../p5r/palace-sae/">嫉妒的赌场（新岛冴）</a></li>
+<li><a href="../../p5r/palace-masayoshi/">傲慢的游轮（狮童）</a></li>
+<li><a href="../../p5r/palace-mementos/">印象空间最深处</a></li>
+<li><a href="../../p5r/palace-qliphoth/">邪恶世界树</a></li>
+<li><a href="../../p5r/palace-maruki/">？？？：研究所（丸喜）</a></li>
+</ul></div>
+<div class="nav-group"><span>推荐攻略</span><ul>
+<li><a href="../../p5r/guide-difficulty/">推荐面具选择与难度建议</a></li>
+<li><a href="../../p5r/guide-max-stats/">把面具属性拉满到 99</a></li>
+</ul></div>
+<div class="nav-group"><span>数据图鉴</span><ul>
+<li><a href="../../p5r/persona-list/">人格面具总表</a></li>
+<li><a href="../../p5r/persona-traits/">面具特性一览</a></li>
+</ul></div>
+<div class="nav-group"><span>日常</span><ul>
+<li><a href="../../p5r/crossword/">填字游戏答案</a></li>
+</ul></div>
+<div class="nav-group"><span>其他</span><ul>
+<li><a href="../../p5r/misc-links/">延伸阅读与外部资源</a></li>
+</ul></div>
+</div>
+<div class="nav-game">
+<a class="nav-game-title" href="../../p3p/">P3P 携带版</a>
+<div class="nav-group"><span>常用攻略</span><ul>
+<li><a href="../../p3p/guide-notice/">游玩前注意事项</a></li>
+<li><a href="../../p3p/guide-male-schedule/">男主篇一周目全社群 MAX 日程</a></li>
+<li><a href="../../p3p/guide-female-schedule/">女主篇一周目全社群 MAX 日程</a></li>
+<li><a href="../../p3p/guide-gift/">送礼物攻略</a></li>
+</ul></div>
+<div class="nav-group"><span>数据图鉴</span><ul>
+<li><a href="../../p3p/fusion-table/">全面具合成表</a></li>
+<li><a href="../../p3p/persona-list/">全面具属性及出现位置</a></li>
+<li><a href="../../p3p/equipment/">全装备列表及获得方式</a></li>
+<li><a href="../../p3p/enemy-weakness/">全敌人属性弱点及掉落</a></li>
+<li><a href="../../p3p/skills/">技能一览</a></li>
+<li><a href="../../p3p/social-links/">全社群解锁地点和条件</a></li>
+<li><a href="../../p3p/side-quests/">支线任务攻略</a></li>
+<li><a href="../../p3p/weapon-fusion/">武器合成攻略</a></li>
+</ul></div>
+</div>
+<div class="nav-game">
+<a class="nav-game-title" href="../../p4g/">P4G 黄金版</a>
+<div class="nav-group"><span>常用攻略</span><ul>
+<li><a href="../../p4g/guide-main/">P4G 完整攻略</a></li>
+</ul></div>
+<div class="nav-group"><span>数据图鉴</span><ul>
+<li><a href="../../p4g/enemy-weakness/">全敌人弱点属性</a></li>
+<li><a href="../../p4g/persona-fusion/">全面具合成表</a></li>
+<li><a href="../../p4g/skills/">技能与技能卡</a></li>
+<li><a href="../../p4g/tasks/">全支线任务</a></li>
+<li><a href="../../p4g/trophies/">成就奖杯列表</a></li>
+</ul></div>
+<div class="nav-group"><span>日常</span><ul>
+<li><a href="../../p4g/schedule-01/">1 月日程</a></li>
+<li><a href="../../p4g/schedule-02/">2 月日程</a></li>
+<li><a href="../../p4g/schedule-03/">3 月日程</a></li>
+<li><a href="../../p4g/schedule-04/">4 月日程</a></li>
+<li><a href="../../p4g/schedule-05/">5 月日程</a></li>
+<li><a href="../../p4g/schedule-06/">6 月日程</a></li>
+<li><a href="../../p4g/schedule-07/">7 月日程</a></li>
+<li><a href="../../p4g/schedule-08/">8 月日程</a></li>
+<li><a href="../../p4g/schedule-09/">9 月日程</a></li>
+<li><a href="../../p4g/schedule-10/">10 月日程</a></li>
+<li><a href="../../p4g/schedule-11/">11 月日程</a></li>
+<li><a href="../../p4g/schedule-12/">12 月日程</a></li>
+</ul></div>
+</div>
+<div class="nav-game">
+<a class="nav-game-title" href="../../arknights/">明日方舟</a>
+<div class="nav-group"><span>集成战略·黑流树海</span><ul>
+<li><a href="../../arknights/mirage-iii/">误入奇境 · III 血色空脉</a></li>
+<li><a href="../../arknights/mirage-iv/">误入奇境 · IV 受害者腐殖</a></li>
+<li><a href="../../arknights/mirage-iv-recall/">误入奇境 · IV 受害者腐殖（追忆规则）</a></li>
+<li><a href="../../arknights/mirage-v/">误入奇境 · V 卡德霍之颅</a></li>
+<li><a href="../../arknights/tree-sea-events/">不期而遇事件总表（树海 dlc0）</a></li>
+</ul></div>
+<div class="nav-group"><span>集成战略·界园</span><ul>
+<li><a href="../../arknights/jy-events-dlc1/">不期而遇事件总表（界园 dlc1）</a></li>
+<li><a href="../../arknights/jy-events-dlc2/">不期而遇事件总表（界园 dlc2）</a></li>
+<li><a href="../../arknights/jy-ideas/">构想分布表</a></li>
+<li><a href="../../arknights/jy-hidden-enemies/">隐藏出怪表</a></li>
+<li><a href="../../arknights/jy-collectibles-deer/">去伪存真藏品表（鹿版）</a></li>
+<li><a href="../../arknights/jy-collectibles-zhe/">去伪存真藏品表（哲版）</a></li>
+<li><a href="../../arknights/jy-ending12-route/">1、2 结局船路线图</a></li>
+<li><a href="../../arknights/jy-ending2-dr/">2 结局减伤区域图</a></li>
+<li><a href="../../arknights/jy-layer3-nodes/">三层节点统计（已完成使命）</a></li>
+<li><a href="../../arknights/jy-tongbao/">通宝交换学一图流</a></li>
+<li><a href="../../arknights/jy-finale-route/">终曲合声路线图</a></li>
+</ul></div>
+<div class="nav-group"><span>集成战略·通用机制</span><ul>
+<li><a href="../../arknights/gen-exp/">经验表</a></li>
+<li><a href="../../arknights/gen-ingot/">源石锭表</a></li>
+<li><a href="../../arknights/gen-random-events/">不期而遇事件表（多期并排）</a></li>
+<li><a href="../../arknights/gen-boss/">BOSS 数值表</a></li>
+<li><a href="../../arknights/gen-eras/">年代表</a></li>
+<li><a href="../../arknights/gen-narrow-encounter/">狭路相逢表</a></li>
+<li><a href="../../arknights/gen-shop-rare/">商店高级藏品表</a></li>
+<li><a href="../../arknights/gen-shop-stats/">商店统计</a></li>
+<li><a href="../../arknights/gen-lixue-manual/">里雪的计算手册</a></li>
+</ul></div>
+<div class="nav-group"><span>仙术杯#6 赛事数据</span><ul>
+<li><a href="../../arknights/xs6-players/">仙术杯#6 选手统计</a></li>
+<li><a href="../../arknights/xs6-finance/">仙术杯#6 财报</a></li>
+</ul></div>
+</div>
+<div class="nav-game">
+<a class="nav-game-title" href="../../boardgame/">桌游</a>
+<div class="nav-group"><span>排行榜</span><ul>
+<li><a href="../../boardgame/bgg-top100/">BGG 排行榜 Top 100</a></li>
+<li><a href="../../boardgame/bgg-top30/">Top 30 逐款对照</a></li>
+</ul></div>
+<div class="nav-group"><span>读榜指南</span><ul>
+<li><a href="../../boardgame/reading-rank/">怎么读 BGG 排行榜</a></li>
+</ul></div>
+</div>
+<div class="nav-game">
+<a class="nav-game-title" href="../../zgsxq/">中国式相亲</a>
+<div class="nav-group"><span>剧情选项</span><ul>
+<li><a href="../../zgsxq/main-route/">主线剧情选项</a></li>
+<li><a href="../../zgsxq/yeqingyu-route/">叶轻语剧情选项</a></li>
+<li><a href="../../zgsxq/nike-route/">妮可剧情选项</a></li>
+<li><a href="../../zgsxq/linxi-route/">林汐剧情选项</a></li>
+<li><a href="../../zgsxq/gumeng-route/">顾梦剧情选项</a></li>
+</ul></div>
+<div class="nav-group"><span>任务与事件</span><ul>
+<li><a href="../../zgsxq/events/">全突发事件</a></li>
+<li><a href="../../zgsxq/independent-tasks/">全独立任务</a></li>
+<li><a href="../../zgsxq/fishing/">垂钓任务线</a></li>
+<li><a href="../../zgsxq/pullup-bar/">单杠大爷任务线</a></li>
+<li><a href="../../zgsxq/commission-tasks/">全委托世界任务</a></li>
+</ul></div>
+<div class="nav-group"><span>数据图鉴</span><ul>
+<li><a href="../../zgsxq/gifts/">角色礼物喜好总表</a></li>
+<li><a href="../../zgsxq/helper-gifts/">恋爱帮手喜好礼物</a></li>
+<li><a href="../../zgsxq/equipment/">装备清单（储备充足）</a></li>
+</ul></div>
+<div class="nav-group"><span>成就</span><ul>
+<li><a href="../../zgsxq/achievements/" class="active">成就一览</a></li>
+</ul></div>
+</div>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <article class="article panel">
+        <nav class="breadcrumb" aria-label="面包屑">
+          <a href="../../">首页</a>
+          <b>/</b>
+          <span>中国式相亲</span>
+          <b>/</b>
+          <span aria-current="page">成就一览</span>
+        </nav>
+        <header class="article-head">
+          <h1>成就一览</h1>
+          <p class="article-meta">最近更新于 2026-12-21</p>
+        </header>
+        <div class="prose">
+<p>3DM 为《中国式相亲》的每个成就单独发了一篇短文。本站把这 24 篇合并成一张表： 「成就」与「达成条件」取自每篇正文，「做法 / 备注」取原文后续的条件说明或作者补充。</p>
+<p>相关页面：<a href="../../zgsxq/equipment/">装备清单（储备充足）</a> · <a href="../../zgsxq/helper-gifts/">恋爱帮手喜好礼物</a> · <a href="../../zgsxq/gifts/">角色礼物喜好总表</a></p>
+<figure class="data-table"><table data-rows="24"><caption>中国式相亲 成就一览（24 项 · 按 3DM 攻略文章顺序）</caption><thead><tr><th>成就</th><th>达成条件</th><th>做法 / 备注</th></tr></thead><tbody><tr><td>我有罪</td><td>达成“账单预期未还”的结局</td><td>不管账单直到逾期，有钱也直接结束。</td></tr><tr><td>孑然一身</td><td>达成孤狼结局</td><td>只到热恋不进婚前阶段然后睡到结局。</td></tr><tr><td>一步之遥</td><td>达成任意女主线分手结局</td><td>刚进婚前阶段然后睡到结局。</td></tr><tr><td>白璧微瑕</td><td>达成任意女主线结局</td><td>婚礼出门前睡到结局，很抽象的成就。</td></tr><tr><td>入赘豪门</td><td>达成顾梦线完美结局</td><td>财务自由的情况下，叶轻语最喜欢【厨房工具套装】，妮可最喜欢【春歌的和服】，林汐最喜欢【爱驴仕旅行箱】，顾梦最喜欢【米歇尔音响】。</td></tr><tr><td>咸鱼</td><td>钓鱼钓到鸿禧皇后鱼</td><td>钓竿竹+鱼饵蓝调，晚上钓出来的不知道是不是玄学（呃啊啊啊啊这么难钓还以为没实装）。</td></tr><tr><td>传说！</td><td>成功招募一个8级及以上的会员</td><td>金圈角色 在月老湾上半区随机刷出。</td></tr><tr><td>还没出招呢</td><td>不使用意愿卡成功邀请一名会员（无法在剧情模式下获得）</td><td>用衍生卡提升意愿。</td></tr><tr><td>大保底</td><td>抽到许愿池的大奖</td><td>结婚登记处许愿池抽奖，许愿币除了地上捡，杂货店也卖，目前版本增加了50抽大保底可出。</td></tr><tr><td>反胃、烧心、消化不良</td><td>同时拥有饱腹、反胃和醉酒状态</td><td>吃完上面臭豆腐刨冰然后夜店拼酒，或者垃圾桶捡个牛奶喝再拼酒。</td></tr><tr><td>两件开心的事</td><td>食用“臭豆腐刨冰”到反胃</td><td>刨冰在晚上夜店下面卖 臭豆腐味确定在开局有</td></tr><tr><td>我也生气了</td><td>鱼缸同时拥有10条河豚</td><td>10条河豚，小鱼干去杂货铺买，或者每日委托的义卖。</td></tr><tr><td>储备充足</td><td>解锁至少24件装备（在同一周目中)</td><td>原文未单列做法，直接附了 31 条装备获取清单（已整理为「装备清单」页）；成就条件是至少 24 件，不是要收齐这 31 件。</td></tr><tr><td>要被包围了</td><td>主角魅力达到100</td><td>夜店小游戏 喝酒然后2次打碟再喝酒 中间外面长椅躺会</td></tr><tr><td>胆比心大</td><td>主角勇气达到100</td><td>网吧小游戏，单路猛冲就行了，留个冰冻或者3血卡避免4飞机偷家。</td></tr><tr><td>一小步</td><td>解锁汤师傅的全部技能</td><td>汤师傅在北面的澡堂里，喜欢二锅头。</td></tr><tr><td>鹊桥有情</td><td>解锁李芊羽的全部技能</td><td>李芊羽在购物中心右上占卜店，稀有物品可以送【缤纷果茶猫】。</td></tr><tr><td>向日葵的春天</td><td>解锁罗天成的全部技能</td><td>主线扫地师傅，稀有物品可以送【限量款墨水笔】。</td></tr><tr><td>出师了</td><td>完成董叔的系列任务</td><td>中央公园，小任务好像也需要全完成。</td></tr><tr><td>无声的爱</td><td>解锁“志雄杂货店”</td><td>每日委托任务，大概第10天解锁，破bug终于修好了是吧。</td></tr><tr><td>还是被发现了</td><td>林汐剧情中检查身体被发现骨折（无法在剧情模式下获得）</td><td>林汐婚前阶段任务【藏匿在最深处】 婚检前被车撞下 （还以为是开头那次的医院检查 结果被车撞了半天不解锁）。</td></tr><tr><td>人格魅力</td><td>顾梦剧情中在不揭露雷小君破绽的情况下说服他（无法在剧情模式下获得）</td><td>顾梦热恋阶段任务【危机与机遇】 需要打牌。</td></tr><tr><td>闪避成功</td><td>妮可剧情中成功说服jokker（无法在剧情模式下获得）</td><td>妮可初识阶段任务【泼天的富贵】 需要打牌 最快第2天触发。</td></tr><tr><td>脚先着地</td><td>叶轻语剧情中成功落地（无法在剧情模式下获得）</td><td>叶清语热恋阶段任务【禁忌时刻】 出门后21点体能爬水管。</td></tr></tbody></table></figure>
+<h2 id="读表要点">读表要点</h2>
+<ul>
+<li>共 <strong>24 项成就</strong>，来自 24 篇独立短文（2025-02-25 发布，作者 lz），按 3DM 列表的文章顺序 （文章编号 3962095 → 3962059）排列。</li>
+<li>其中 <strong>5 项</strong>的达成条件原文标注了「（无法在剧情模式下获得）」：还没出招呢、 还是被发现了、人格魅力、闪避成功、脚先着地。</li>
+<li><strong>「储备充足」</strong>在原文里先列条件、再附了 31 条装备获取清单；清单已单独整理为 <a href="../../zgsxq/equipment/">装备清单（储备充足）</a>，本表的「做法 / 备注」是对这一结构的说明， 不是原文原句（其余 23 行均为原文照录）。成就条件是「至少 24 件装备」，不是要收齐 31 件。</li>
+<li><strong>「入赘豪门」的做法与礼物页有一处口径差异</strong>：本页原文写「顾梦最喜欢【米歇尔音响】」， 而 3DM 的<a href="../../zgsxq/gifts/">角色礼物喜好总表</a>把「米歇尔音响」列为顾梦第 2 名（+66）， 第 1 名是「LU三花包」（+70）。两篇都照录，<strong>未替任何一方改数</strong>，请以游戏内实际为准。</li>
+<li>原文「做法」多为玩家口吻的经验，含吐槽与不确定语气（如「很抽象的成就」 「呃啊啊啊啊这么难钓还以为没实装」「破bug终于修好了是吧」「中央公园，小任务好像也需要全完成」）， 本表照录，不改成确定表述。</li>
+<li><strong>原文用字</strong>：「脚先着地」的做法把叶轻语写作「叶清语」；「两件开心的事」的做法写作 「刨冰在晚上夜店下面卖 臭豆腐味确定在开局有」；「反胃、烧心、消化不良」做法里的 「上面臭豆腐刨冰」指的是同系列另一篇「两件开心的事」。上述均照录原文。</li>
+<li>与<a href="../../zgsxq/helper-gifts/">恋爱帮手喜好礼物</a>对应：解锁<strong>汤师傅</strong>全部技能 = 一小步， <strong>李芊羽</strong>全部技能 = 鹊桥有情，<strong>罗天成</strong>全部技能 = 向日葵的春天； 三篇做法里还写了各自可送的稀有物品（二锅头 / 缤纷果茶猫 / 限量款墨水笔）。</li>
+<li>「成就」列按原文写法照录，<code>传说！</code> 带感叹号、「反胃、烧心、消化不良」带顿号； 「还以为是开头那次的医院检查 结果被车撞了半天不解锁」等括号内备注也留在做法列。</li>
+</ul>
+<h2 id="内容出处">内容出处</h2>
+<blockquote><p>3DM 游戏网《中国式相亲》成就做法系列，24 篇均为作者 lz、2025-02-25 发布，逐篇转录：</p>
+<ul>
+<li><a href="https://www.3dmgame.com/gl/3962095.html" target="_blank" rel="noopener noreferrer">我有罪</a> · <a href="https://www.3dmgame.com/gl/3962094.html" target="_blank" rel="noopener noreferrer">孑然一身</a> · <a href="https://www.3dmgame.com/gl/3962093.html" target="_blank" rel="noopener noreferrer">一步之遥</a> · <a href="https://www.3dmgame.com/gl/3962091.html" target="_blank" rel="noopener noreferrer">白璧微瑕</a> · <a href="https://www.3dmgame.com/gl/3962089.html" target="_blank" rel="noopener noreferrer">入赘豪门</a> · <a href="https://www.3dmgame.com/gl/3962087.html" target="_blank" rel="noopener noreferrer">咸鱼</a></li>
+<li><a href="https://www.3dmgame.com/gl/3962086.html" target="_blank" rel="noopener noreferrer">传说</a> · <a href="https://www.3dmgame.com/gl/3962084.html" target="_blank" rel="noopener noreferrer">还没出招呢</a> · <a href="https://www.3dmgame.com/gl/3962082.html" target="_blank" rel="noopener noreferrer">大保底</a> · <a href="https://www.3dmgame.com/gl/3962080.html" target="_blank" rel="noopener noreferrer">反胃烧心消化不良</a> · <a href="https://www.3dmgame.com/gl/3962078.html" target="_blank" rel="noopener noreferrer">两件开心的事</a> · <a href="https://www.3dmgame.com/gl/3962077.html" target="_blank" rel="noopener noreferrer">我也生气了</a></li>
+<li><a href="https://www.3dmgame.com/gl/3962075.html" target="_blank" rel="noopener noreferrer">储备充足</a> · <a href="https://www.3dmgame.com/gl/3962074.html" target="_blank" rel="noopener noreferrer">要被包围了</a> · <a href="https://www.3dmgame.com/gl/3962073.html" target="_blank" rel="noopener noreferrer">胆比心大</a> · <a href="https://www.3dmgame.com/gl/3962072.html" target="_blank" rel="noopener noreferrer">一小步</a> · <a href="https://www.3dmgame.com/gl/3962071.html" target="_blank" rel="noopener noreferrer">鹊桥有情</a> · <a href="https://www.3dmgame.com/gl/3962069.html" target="_blank" rel="noopener noreferrer">向日葵的春天</a></li>
+<li><a href="https://www.3dmgame.com/gl/3962068.html" target="_blank" rel="noopener noreferrer">出师了</a> · <a href="https://www.3dmgame.com/gl/3962065.html" target="_blank" rel="noopener noreferrer">无声的爱</a> · <a href="https://www.3dmgame.com/gl/3962064.html" target="_blank" rel="noopener noreferrer">还是被发现了</a> · <a href="https://www.3dmgame.com/gl/3962062.html" target="_blank" rel="noopener noreferrer">人格魅力</a> · <a href="https://www.3dmgame.com/gl/3962061.html" target="_blank" rel="noopener noreferrer">闪避成功</a> · <a href="https://www.3dmgame.com/gl/3962059.html" target="_blank" rel="noopener noreferrer">脚先着地</a></li>
+</ul>
+<p>原页面注明「本文内容来源于互联网，如有侵权请联系删除」；本站仅转录文字数据并标注来源。</p></blockquote>
+        </div>
+
+      </article>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>攻略内容整理自公开资料，原始出处已在各页面标注。本站为静态站点，构建时生成。</p>
+  </footer>
+
+  <dialog id="searchDialog" class="search-dialog">
+    <div class="search-box">
+      <input id="searchInput" type="search" autocomplete="off" placeholder="搜索攻略页面…">
+      <button id="searchClose" type="button" aria-label="关闭搜索">×</button>
+    </div>
+    <div id="searchResults" class="search-results" aria-live="polite"></div>
+  </dialog>
+
+  <script src="../../assets/wiki.js" defer></script>
+</body>
+</html>
